@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:28:00.911Z",
+  "generatedAt": "2026-12-01T16:59:58.977Z",
   "ghostRosterId": 6,
   "teams": {
     "1": "LilDaveIII",
@@ -42,9 +42,9 @@
       "l": 0,
       "t": 0,
       "gp": 12,
-      "adjPF": 1720.78,
-      "rawPF": 1200.78,
-      "settledPenalties": 26,
+      "adjPF": 1701.68,
+      "rawPF": 1201.68,
+      "settledPenalties": 25,
       "median": {
         "w": 2,
         "l": 0,
@@ -59,8 +59,8 @@
       "l": 6,
       "t": 0,
       "gp": 12,
-      "adjPF": 1921.9,
-      "rawPF": 1241.9,
+      "adjPF": 1927,
+      "rawPF": 1247,
       "settledPenalties": 34,
       "median": {
         "w": 0,
@@ -76,8 +76,8 @@
       "l": 7,
       "t": 0,
       "gp": 12,
-      "adjPF": 2224.62,
-      "rawPF": 1204.62,
+      "adjPF": 2225.62,
+      "rawPF": 1205.62,
       "settledPenalties": 51,
       "median": {
         "w": 2,
@@ -93,8 +93,8 @@
       "l": 9,
       "t": 0,
       "gp": 12,
-      "adjPF": 2199.88,
-      "rawPF": 1259.88,
+      "adjPF": 2213.38,
+      "rawPF": 1273.38,
       "settledPenalties": 47,
       "median": {
         "w": 0,
@@ -110,8 +110,8 @@
       "l": 9,
       "t": 0,
       "gp": 12,
-      "adjPF": 2333.52,
-      "rawPF": 1233.52,
+      "adjPF": 2339.62,
+      "rawPF": 1239.62,
       "settledPenalties": 55,
       "median": {
         "w": 1,
