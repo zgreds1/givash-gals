@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:59:58.977Z",
+  "generatedAt": "2026-12-02T00:52:37.411Z",
   "season": "2026",
   "rows": [
     {
@@ -2657,7 +2657,7 @@
     {
       "id": "7049",
       "name": "Jauan Jennings",
-      "team": "MIN",
+      "team": "—",
       "pos": "WR",
       "gp": 8,
       "raw": 13.4,
@@ -4178,7 +4178,7 @@
     {
       "id": "6828",
       "name": "AJ Dillon",
-      "team": "CAR",
+      "team": "—",
       "pos": "RB",
       "gp": 4,
       "raw": 5.6,
@@ -6193,7 +6193,7 @@
     {
       "id": "11644",
       "name": "Cody Schrader",
-      "team": "—",
+      "team": "DEN",
       "pos": "RB",
       "gp": 4,
       "raw": 3,
@@ -6739,7 +6739,7 @@
     {
       "id": "12971",
       "name": "Ke'Shawn Williams",
-      "team": "CIN",
+      "team": "ARI",
       "pos": "WR",
       "gp": 1,
       "raw": -4,
@@ -8897,7 +8897,7 @@
     {
       "id": "13621",
       "name": "Dillon Bell",
-      "team": "MIN",
+      "team": "CLE",
       "pos": "WR",
       "gp": 1,
       "raw": 0,

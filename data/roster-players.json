@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:59:58.977Z",
+  "generatedAt": "2026-12-02T00:52:37.411Z",
   "players": {
     "96": {
       "name": "Aaron Rodgers",
@@ -374,7 +374,7 @@
     "6828": {
       "name": "AJ Dillon",
       "pos": "RB",
-      "team": "CAR"
+      "team": "—"
     },
     "6853": {
       "name": "Van Jefferson",
@@ -785,6 +785,11 @@
       "name": "Michael Penix Jr.",
       "pos": "QB",
       "team": "ATL"
+    },
+    "11562": {
+      "name": "Spencer Rattler",
+      "pos": "QB",
+      "team": "NO"
     },
     "11563": {
       "name": "Bo Nix",
