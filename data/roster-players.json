@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:52:37.411Z",
+  "generatedAt": "2026-12-03T06:11:26.880Z",
   "players": {
     "96": {
       "name": "Aaron Rodgers",
@@ -194,7 +194,7 @@
     "4718": {
       "name": "Dare Ogunbowale",
       "pos": "RB",
-      "team": "—"
+      "team": "HOU"
     },
     "4881": {
       "name": "Lamar Jackson",
@@ -374,7 +374,7 @@
     "6828": {
       "name": "AJ Dillon",
       "pos": "RB",
-      "team": "—"
+      "team": "PHI"
     },
     "6853": {
       "name": "Van Jefferson",
@@ -414,7 +414,7 @@
     "7561": {
       "name": "Elijah Mitchell",
       "pos": "RB",
-      "team": "PHI"
+      "team": "—"
     },
     "7564": {
       "name": "Ja'Marr Chase",
@@ -890,6 +890,11 @@
       "name": "Kimani Vidal",
       "pos": "RB",
       "team": "LAC"
+    },
+    "11648": {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI"
     },
     "11655": {
       "name": "Tyrone Tracy Jr.",

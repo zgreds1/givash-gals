@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:52:37.411Z",
+  "generatedAt": "2026-12-03T06:11:26.880Z",
   "weeks": [
     {
       "week": 1,
@@ -1282,9 +1282,9 @@
           "inPlay": 126.16,
           "penalties": [
             {
-              "playerId": null,
-              "name": "Empty slot",
-              "reason": "empty-slot",
+              "playerId": "6828",
+              "name": "AJ Dillon",
+              "reason": "zeroed",
               "phase": "final"
             },
             {
@@ -2270,10 +2270,10 @@
       "week": 13,
       "played": false,
       "degenerate": false,
-      "median": 80,
+      "median": 90,
       "medianPool": [
         100,
-        80,
+        100,
         80,
         60
       ],
@@ -2397,8 +2397,8 @@
         },
         "2": {
           "raw": 0,
-          "adjusted": 80,
-          "inPlay": 80,
+          "adjusted": 100,
+          "inPlay": 100,
           "penalties": [
             {
               "playerId": "13269",
@@ -2422,7 +2422,7 @@
               "playerId": "7561",
               "name": "Elijah Mitchell",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "7567",
@@ -2509,8 +2509,8 @@
               "phase": "final"
             }
           ],
-          "settledPenalties": 4,
-          "yetToPlay": 15
+          "settledPenalties": 5,
+          "yetToPlay": 14
         },
         "3": {
           "raw": 0,
@@ -2890,7 +2890,7 @@
         {
           "type": "median",
           "rosterId": 1,
-          "line": 80,
+          "line": 90,
           "result": "W"
         }
       ]

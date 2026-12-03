@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:52:37.411Z",
+  "generatedAt": "2026-12-03T06:11:26.880Z",
   "season": "2026",
   "rows": [
     {
@@ -4061,7 +4061,7 @@
     {
       "id": "6847",
       "name": "Devin Duvernay",
-      "team": "ARI",
+      "team": "—",
       "pos": "WR",
       "gp": 12,
       "raw": 4.7,
@@ -4178,7 +4178,7 @@
     {
       "id": "6828",
       "name": "AJ Dillon",
-      "team": "—",
+      "team": "PHI",
       "pos": "RB",
       "gp": 4,
       "raw": 5.6,
@@ -5751,7 +5751,7 @@
     {
       "id": "7561",
       "name": "Elijah Mitchell",
-      "team": "PHI",
+      "team": "—",
       "pos": "RB",
       "gp": 3,
       "raw": 14.7,
@@ -5855,7 +5855,7 @@
     {
       "id": "12457",
       "name": "Jaydon Blue",
-      "team": "PHI",
+      "team": "—",
       "pos": "RB",
       "gp": 4,
       "raw": -2.6,
@@ -6180,7 +6180,7 @@
     {
       "id": "4718",
       "name": "Dare Ogunbowale",
-      "team": "—",
+      "team": "HOU",
       "pos": "RB",
       "gp": 6,
       "raw": 2.8,
@@ -6856,7 +6856,7 @@
     {
       "id": "4464",
       "name": "Nick Mullens",
-      "team": "JAX",
+      "team": "SEA",
       "pos": "QB",
       "gp": 1,
       "raw": -0.3,
@@ -6999,7 +6999,7 @@
     {
       "id": "6659",
       "name": "Craig Reynolds",
-      "team": "—",
+      "team": "TB",
       "pos": "RB",
       "gp": 1,
       "raw": 0.4,
@@ -7584,7 +7584,7 @@
     {
       "id": "5086",
       "name": "Marquez Valdes-Scantling",
-      "team": "—",
+      "team": "DAL",
       "pos": "WR",
       "gp": 3,
       "raw": 3.2,
@@ -8078,7 +8078,7 @@
     {
       "id": "7597",
       "name": "Kenny Yeboah",
-      "team": "ARI",
+      "team": "—",
       "pos": "TE",
       "gp": 1,
       "raw": 0,
