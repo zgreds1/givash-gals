@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:11:26.880Z",
+  "generatedAt": "2026-12-04T14:17:59.400Z",
   "players": {
     "96": {
       "name": "Aaron Rodgers",
@@ -211,6 +211,11 @@
       "pos": "WR",
       "team": "SF"
     },
+    "4972": {
+      "name": "Mason Rudolph",
+      "pos": "QB",
+      "team": "PIT"
+    },
     "4981": {
       "name": "Calvin Ridley",
       "pos": "WR",
@@ -235,6 +240,11 @@
       "name": "Courtland Sutton",
       "pos": "WR",
       "team": "DEN"
+    },
+    "5095": {
+      "name": "Daniel Carlson",
+      "pos": "K",
+      "team": "MIA"
     },
     "5119": {
       "name": "Jason Sanders",
@@ -359,7 +369,7 @@
     "6806": {
       "name": "J.K. Dobbins",
       "pos": "RB",
-      "team": "DEN"
+      "team": "—"
     },
     "6813": {
       "name": "Jonathan Taylor",
@@ -372,7 +382,7 @@
       "team": "CHI"
     },
     "6828": {
-      "name": "AJ Dillon",
+      "name": "A.J. Dillon",
       "pos": "RB",
       "team": "PHI"
     },
@@ -380,6 +390,11 @@
       "name": "Van Jefferson",
       "pos": "WR",
       "team": "WAS"
+    },
+    "6865": {
+      "name": "Colby Parkinson",
+      "pos": "TE",
+      "team": "LAR"
     },
     "6931": {
       "name": "DeeJay Dallas",
