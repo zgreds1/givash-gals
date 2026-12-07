@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:07:09.315Z",
+  "generatedAt": "2026-12-07T06:29:03.577Z",
   "weeks": [
     {
       "week": 1,
@@ -2270,45 +2270,39 @@
       "week": 13,
       "played": true,
       "degenerate": false,
-      "median": 169.71,
+      "median": 234.22,
       "medianPool": [
-        229.9,
-        183.8,
-        155.62,
-        87.24
+        252.4,
+        239.7,
+        228.74,
+        131.02
       ],
       "teams": {
         "1": {
-          "raw": 93.8,
-          "adjusted": 93.8,
-          "inPlay": 113.8,
+          "raw": 122.22,
+          "adjusted": 142.22,
+          "inPlay": 142.22,
           "penalties": [
             {
               "playerId": "5045",
               "name": "Courtland Sutton",
               "reason": "zeroed",
-              "phase": "live"
+              "phase": "final"
             }
           ],
-          "settledPenalties": 0,
+          "settledPenalties": 1,
           "yetToPlay": 0
         },
         "2": {
-          "raw": 87.24,
-          "adjusted": 87.24,
-          "inPlay": 107.24,
+          "raw": 111.02,
+          "adjusted": 131.02,
+          "inPlay": 131.02,
           "penalties": [
-            {
-              "playerId": "4972",
-              "name": "Mason Rudolph",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
             {
               "playerId": "12542",
               "name": "Efton Chism III",
               "reason": "zeroed",
-              "phase": "live"
+              "phase": "final"
             },
             {
               "playerId": "13286",
@@ -2323,13 +2317,13 @@
               "phase": "upcoming"
             }
           ],
-          "settledPenalties": 0,
-          "yetToPlay": 3
+          "settledPenalties": 1,
+          "yetToPlay": 2
         },
         "3": {
-          "raw": 35.62,
-          "adjusted": 155.62,
-          "inPlay": 195.62,
+          "raw": 48.74,
+          "adjusted": 228.74,
+          "inPlay": 228.74,
           "penalties": [
             {
               "playerId": "9229",
@@ -2341,19 +2335,19 @@
               "playerId": "11575",
               "name": "Ray Davis",
               "reason": "zeroed",
-              "phase": "live"
+              "phase": "final"
             },
             {
               "playerId": "12531",
               "name": "Trevor Etienne",
               "reason": "zeroed",
-              "phase": "live"
+              "phase": "final"
             },
             {
               "playerId": "11199",
               "name": "Emari Demercado",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "13333",
@@ -2386,13 +2380,13 @@
               "phase": "final"
             }
           ],
-          "settledPenalties": 6,
-          "yetToPlay": 1
+          "settledPenalties": 9,
+          "yetToPlay": 0
         },
         "4": {
-          "raw": 49.9,
-          "adjusted": 229.9,
-          "inPlay": 229.9,
+          "raw": 59.7,
+          "adjusted": 239.7,
+          "inPlay": 239.7,
           "penalties": [
             {
               "playerId": "5870",
@@ -2443,12 +2437,6 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "12474",
-              "name": "Woody Marks",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "9482",
               "name": "Michael Mayer",
               "reason": "zeroed",
@@ -2468,12 +2456,12 @@
             }
           ],
           "settledPenalties": 9,
-          "yetToPlay": 3
+          "yetToPlay": 2
         },
         "5": {
-          "raw": 83.8,
-          "adjusted": 183.8,
-          "inPlay": 223.8,
+          "raw": 112.4,
+          "adjusted": 252.4,
+          "inPlay": 252.4,
           "penalties": [
             {
               "playerId": "96",
@@ -2491,13 +2479,7 @@
               "playerId": "8122",
               "name": "Zonovan Knight",
               "reason": "zeroed",
-              "phase": "live"
-            },
-            {
-              "playerId": "10218",
-              "name": "Xavier Hutchinson",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "12502",
@@ -2509,7 +2491,7 @@
               "playerId": "10231",
               "name": "Elijah Higgins",
               "reason": "zeroed",
-              "phase": "live"
+              "phase": "final"
             },
             {
               "playerId": "12498",
@@ -2524,8 +2506,8 @@
               "phase": "final"
             }
           ],
-          "settledPenalties": 5,
-          "yetToPlay": 2
+          "settledPenalties": 7,
+          "yetToPlay": 1
         }
       },
       "matchups": [
@@ -2548,7 +2530,7 @@
         {
           "type": "median",
           "rosterId": 1,
-          "line": 169.71,
+          "line": 234.22,
           "result": "W"
         }
       ]
