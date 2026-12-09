@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:10.945Z",
+  "generatedAt": "2026-12-09T19:56:07.058Z",
   "season": "2026",
   "rows": [
     {
@@ -6024,7 +6024,7 @@
     {
       "id": "12457",
       "name": "Jaydon Blue",
-      "team": "PHI",
+      "team": "—",
       "pos": "RB",
       "gp": 4,
       "raw": -2.6,
@@ -7272,7 +7272,7 @@
     {
       "id": "11582",
       "name": "Carson Steele",
-      "team": "—",
+      "team": "PHI",
       "pos": "RB",
       "gp": 2,
       "raw": 0.9,
@@ -8208,7 +8208,7 @@
     {
       "id": "7496",
       "name": "Nick Westbrook-Ikhine",
-      "team": "IND",
+      "team": "—",
       "pos": "WR",
       "gp": 6,
       "raw": 0,
@@ -8227,6 +8227,19 @@
       "raw": 0,
       "pen": 13,
       "truePen": 12,
+      "saved": 0,
+      "total": 260,
+      "ppg": 20
+    },
+    {
+      "id": "7537",
+      "name": "Jaret Patterson",
+      "team": "DEN",
+      "pos": "RB",
+      "gp": 1,
+      "raw": 0,
+      "pen": 13,
+      "truePen": 1,
       "saved": 0,
       "total": 260,
       "ppg": 20
@@ -8448,6 +8461,19 @@
       "raw": 0,
       "pen": 13,
       "truePen": 3,
+      "saved": 0,
+      "total": 260,
+      "ppg": 20
+    },
+    {
+      "id": "11082",
+      "name": "Ben Sims",
+      "team": "SEA",
+      "pos": "TE",
+      "gp": 1,
+      "raw": 0,
+      "pen": 13,
+      "truePen": 1,
       "saved": 0,
       "total": 260,
       "ppg": 20
