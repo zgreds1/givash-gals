@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:10.945Z",
+  "generatedAt": "2026-12-10T21:56:32.155Z",
   "players": {
     "96": {
       "name": "Aaron Rodgers",
@@ -20,6 +20,11 @@
       "name": "Nick Folk",
       "pos": "K",
       "team": "—"
+    },
+    "829": {
+      "name": "Andy Dalton",
+      "pos": "QB",
+      "team": "ATL"
     },
     "1166": {
       "name": "Kirk Cousins",
@@ -761,6 +766,11 @@
       "pos": "QB",
       "team": "CHI"
     },
+    "11261": {
+      "name": "Andre Szmyt",
+      "pos": "K",
+      "team": "CLE"
+    },
     "11280": {
       "name": "Brady Russell",
       "pos": "RB",
@@ -1345,6 +1355,11 @@
       "name": "Philadelphia Eagles",
       "pos": "DEF",
       "team": "PHI"
+    },
+    "PIT": {
+      "name": "Pittsburgh Steelers",
+      "pos": "DEF",
+      "team": "PIT"
     },
     "TEN": {
       "name": "Tennessee Titans",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:10.945Z",
+  "generatedAt": "2026-12-10T21:56:32.155Z",
   "weeks": [
     {
       "week": 1,
@@ -2527,18 +2527,18 @@
       "week": 14,
       "played": false,
       "degenerate": false,
-      "median": 20,
+      "median": 10,
       "medianPool": [
         120,
         20,
-        20,
-        20
+        0,
+        0
       ],
       "teams": {
         "1": {
           "raw": 0,
-          "adjusted": 20,
-          "inPlay": 20,
+          "adjusted": 0,
+          "inPlay": 0,
           "penalties": [
             {
               "playerId": "11292",
@@ -2547,10 +2547,10 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "11648",
-              "name": "Kedon Slovis",
+              "playerId": "11565",
+              "name": "J.J. McCarthy",
               "reason": "zeroed",
-              "phase": "final"
+              "phase": "upcoming"
             },
             {
               "playerId": "11562",
@@ -2649,8 +2649,8 @@
               "phase": "upcoming"
             }
           ],
-          "settledPenalties": 1,
-          "yetToPlay": 18
+          "settledPenalties": 0,
+          "yetToPlay": 19
         },
         "2": {
           "raw": 0,
@@ -2771,12 +2771,12 @@
         },
         "3": {
           "raw": 0,
-          "adjusted": 20,
-          "inPlay": 20,
+          "adjusted": 0,
+          "inPlay": 0,
           "penalties": [
             {
-              "playerId": "12494",
-              "name": "Kyle McCord",
+              "playerId": "829",
+              "name": "Andy Dalton",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -2877,20 +2877,14 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "4227",
-              "name": "Harrison Butker",
+              "playerId": "11261",
+              "name": "Andre Szmyt",
               "reason": "zeroed",
               "phase": "upcoming"
-            },
-            {
-              "playerId": "ARI",
-              "name": "Arizona Cardinals",
-              "reason": "bye-def",
-              "phase": "final"
             }
           ],
-          "settledPenalties": 1,
-          "yetToPlay": 18
+          "settledPenalties": 0,
+          "yetToPlay": 19
         },
         "4": {
           "raw": 0,
@@ -3148,13 +3142,13 @@
             2,
             3
           ],
-          "winner": null
+          "winner": 3
         },
         {
           "type": "median",
           "rosterId": 4,
-          "line": 20,
-          "result": "T"
+          "line": 10,
+          "result": "L"
         }
       ]
     }
