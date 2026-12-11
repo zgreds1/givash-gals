@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:38:10.945Z",
+  "generatedAt": "2026-12-11T22:50:27.454Z",
   "ghostRosterId": 6,
   "teams": {
     "1": "LilDaveIII",
@@ -38,12 +38,12 @@
   "standings": [
     {
       "rosterId": 1,
-      "w": 13,
+      "w": 14,
       "l": 0,
       "t": 0,
-      "gp": 13,
-      "adjPF": 1843.9,
-      "rawPF": 1323.9,
+      "gp": 14,
+      "adjPF": 1856.72,
+      "rawPF": 1336.72,
       "settledPenalties": 26,
       "median": {
         "w": 3,
@@ -55,10 +55,10 @@
     },
     {
       "rosterId": 3,
-      "w": 7,
+      "w": 8,
       "l": 6,
       "t": 0,
-      "gp": 13,
+      "gp": 14,
       "adjPF": 2155.74,
       "rawPF": 1295.74,
       "settledPenalties": 43,
@@ -68,58 +68,58 @@
         "t": 0
       },
       "unresolvedTie": false,
-      "winPct": 0.5384615384615384
+      "winPct": 0.5714285714285714
     },
     {
       "rosterId": 5,
       "w": 5,
-      "l": 8,
+      "l": 9,
       "t": 0,
-      "gp": 13,
-      "adjPF": 2476.02,
-      "rawPF": 1316.02,
-      "settledPenalties": 58,
+      "gp": 14,
+      "adjPF": 2597.72,
+      "rawPF": 1317.72,
+      "settledPenalties": 64,
       "median": {
         "w": 2,
         "l": 1,
         "t": 0
       },
       "unresolvedTie": false,
-      "winPct": 0.38461538461538464
+      "winPct": 0.35714285714285715
     },
     {
       "rosterId": 2,
       "w": 4,
-      "l": 9,
+      "l": 10,
       "t": 0,
-      "gp": 13,
-      "adjPF": 2366.2,
-      "rawPF": 1386.2,
-      "settledPenalties": 49,
+      "gp": 14,
+      "adjPF": 2417.24,
+      "rawPF": 1397.24,
+      "settledPenalties": 51,
       "median": {
         "w": 0,
         "l": 2,
         "t": 0
       },
       "unresolvedTie": false,
-      "winPct": 0.3076923076923077
+      "winPct": 0.2857142857142857
     },
     {
       "rosterId": 4,
-      "w": 3,
+      "w": 4,
       "l": 10,
       "t": 0,
-      "gp": 13,
-      "adjPF": 2615.42,
-      "rawPF": 1315.42,
-      "settledPenalties": 65,
+      "gp": 14,
+      "adjPF": 2636.52,
+      "rawPF": 1316.52,
+      "settledPenalties": 66,
       "median": {
-        "w": 1,
+        "w": 2,
         "l": 1,
         "t": 0
       },
       "unresolvedTie": false,
-      "winPct": 0.23076923076923078
+      "winPct": 0.2857142857142857
     }
   ]
 }

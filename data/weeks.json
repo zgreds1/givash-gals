@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:56:32.155Z",
+  "generatedAt": "2026-12-11T22:50:27.454Z",
   "weeks": [
     {
       "week": 1,
@@ -2525,27 +2525,21 @@
     },
     {
       "week": 14,
-      "played": false,
+      "played": true,
       "degenerate": false,
-      "median": 10,
+      "median": 31.93,
       "medianPool": [
-        120,
-        20,
-        0,
+        121.7,
+        51.04,
+        12.82,
         0
       ],
       "teams": {
         "1": {
-          "raw": 0,
-          "adjusted": 0,
-          "inPlay": 0,
+          "raw": 12.82,
+          "adjusted": 12.82,
+          "inPlay": 12.82,
           "penalties": [
-            {
-              "playerId": "11292",
-              "name": "Tommy DeVito",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
             {
               "playerId": "11565",
               "name": "J.J. McCarthy",
@@ -2641,21 +2635,15 @@
               "name": "Ameer Abdullah",
               "reason": "zeroed",
               "phase": "upcoming"
-            },
-            {
-              "playerId": "12713",
-              "name": "Andy Borregales",
-              "reason": "zeroed",
-              "phase": "upcoming"
             }
           ],
           "settledPenalties": 0,
-          "yetToPlay": 19
+          "yetToPlay": 17
         },
         "2": {
-          "raw": 0,
-          "adjusted": 20,
-          "inPlay": 20,
+          "raw": 11.04,
+          "adjusted": 51.04,
+          "inPlay": 51.04,
           "penalties": [
             {
               "playerId": "11557",
@@ -2670,12 +2658,6 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "1166",
-              "name": "Kirk Cousins",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "12469",
               "name": "Dylan Sampson",
               "reason": "zeroed",
@@ -2684,12 +2666,6 @@
             {
               "playerId": "13337",
               "name": "Emmett Johnson",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "8408",
-              "name": "Jordan Mason",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -2721,7 +2697,7 @@
               "playerId": "12542",
               "name": "Efton Chism III",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "6865",
@@ -2766,8 +2742,8 @@
               "phase": "upcoming"
             }
           ],
-          "settledPenalties": 1,
-          "yetToPlay": 18
+          "settledPenalties": 2,
+          "yetToPlay": 15
         },
         "3": {
           "raw": 0,
@@ -2887,9 +2863,9 @@
           "yetToPlay": 19
         },
         "4": {
-          "raw": 0,
-          "adjusted": 20,
-          "inPlay": 20,
+          "raw": 1.1,
+          "adjusted": 21.1,
+          "inPlay": 21.1,
           "penalties": [
             {
               "playerId": "4046",
@@ -2906,12 +2882,6 @@
             {
               "playerId": "1373",
               "name": "Geno Smith",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12491",
-              "name": "Corey Kiner",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3001,12 +2971,12 @@
             }
           ],
           "settledPenalties": 1,
-          "yetToPlay": 18
+          "yetToPlay": 17
         },
         "5": {
-          "raw": 0,
-          "adjusted": 120,
-          "inPlay": 120,
+          "raw": 1.7,
+          "adjusted": 121.7,
+          "inPlay": 121.7,
           "penalties": [
             {
               "playerId": "12522",
@@ -3023,12 +2993,6 @@
             {
               "playerId": "2306",
               "name": "Jameis Winston",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "6931",
-              "name": "DeeJay Dallas",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3124,7 +3088,7 @@
             }
           ],
           "settledPenalties": 6,
-          "yetToPlay": 13
+          "yetToPlay": 12
         }
       },
       "matchups": [
@@ -3147,8 +3111,8 @@
         {
           "type": "median",
           "rosterId": 4,
-          "line": 10,
-          "result": "L"
+          "line": 31.93,
+          "result": "W"
         }
       ]
     }
