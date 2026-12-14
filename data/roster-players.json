@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:56:32.155Z",
+  "generatedAt": "2026-12-14T06:57:59.058Z",
   "players": {
     "96": {
       "name": "Aaron Rodgers",
@@ -401,6 +401,11 @@
       "pos": "TE",
       "team": "LAR"
     },
+    "6918": {
+      "name": "Salvon Ahmed",
+      "pos": "RB",
+      "team": "CHI"
+    },
     "6931": {
       "name": "DeeJay Dallas",
       "pos": "RB",
@@ -585,6 +590,11 @@
       "name": "Chig Okonkwo",
       "pos": "TE",
       "team": "WAS"
+    },
+    "8223": {
+      "name": "Velus Jones Jr.",
+      "pos": "WR",
+      "team": "SEA"
     },
     "8408": {
       "name": "Jordan Mason",
@@ -1269,7 +1279,7 @@
     "13603": {
       "name": "Gregory Desrosiers Jr.",
       "pos": "RB",
-      "team": "NYG"
+      "team": "—"
     },
     "13833": {
       "name": "Dominic Zvada",
