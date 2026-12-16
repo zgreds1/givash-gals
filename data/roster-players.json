@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T19:59:52.527Z",
+  "generatedAt": "2026-12-16T06:22:51.561Z",
   "players": {
     "96": {
       "name": "Aaron Rodgers",
@@ -930,6 +930,11 @@
       "name": "Kedon Slovis",
       "pos": "QB",
       "team": "ARI"
+    },
+    "11653": {
+      "name": "Charlie Smyth",
+      "pos": "K",
+      "team": "NO"
     },
     "11655": {
       "name": "Tyrone Tracy Jr.",
