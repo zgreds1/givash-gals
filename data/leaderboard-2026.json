@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:48:19.352Z",
+  "generatedAt": "2026-12-17T12:20:30.176Z",
   "season": "2026",
   "rows": [
     {
@@ -5374,7 +5374,7 @@
     {
       "id": "8116",
       "name": "Pierre Strong Jr.",
-      "team": "GB",
+      "team": "—",
       "pos": "RB",
       "gp": 5,
       "raw": 17,
@@ -5555,7 +5555,7 @@
     },
     {
       "id": "13603",
-      "name": "Gregory Desrosiers Jr.",
+      "name": "Gregory Desrosiers",
       "team": "LAC",
       "pos": "RB",
       "gp": 4,
@@ -5842,7 +5842,7 @@
     {
       "id": "11056",
       "name": "Jared Wayne",
-      "team": "MIA",
+      "team": "—",
       "pos": "WR",
       "gp": 7,
       "raw": 8.5,
@@ -6141,7 +6141,7 @@
     {
       "id": "12457",
       "name": "Jaydon Blue",
-      "team": "—",
+      "team": "NO",
       "pos": "RB",
       "gp": 4,
       "raw": -2.6,
@@ -6440,7 +6440,7 @@
     {
       "id": "4718",
       "name": "Dare Ogunbowale",
-      "team": "HOU",
+      "team": "—",
       "pos": "RB",
       "gp": 6,
       "raw": 2.8,
@@ -7690,13 +7690,13 @@
       "name": "Stetson Bennett IV",
       "team": "LAR",
       "pos": "QB",
-      "gp": 2,
+      "gp": 3,
       "raw": 1.42,
       "pen": 13,
-      "truePen": 1,
+      "truePen": 2,
       "saved": 0,
       "total": 261.42,
-      "ppg": 10.71
+      "ppg": 13.81
     },
     {
       "id": "6786",
@@ -8364,7 +8364,7 @@
     {
       "id": "7537",
       "name": "Jaret Patterson",
-      "team": "DEN",
+      "team": "—",
       "pos": "RB",
       "gp": 1,
       "raw": 0,
@@ -8755,7 +8755,7 @@
       "id": "12267",
       "name": "Qadir Ismail",
       "team": "CHI",
-      "pos": "WR",
+      "pos": "TE",
       "gp": 2,
       "raw": 0,
       "pen": 14,
@@ -9038,6 +9038,19 @@
       "ppg": 20
     },
     {
+      "id": "13348",
+      "name": "J'Mari Taylor",
+      "team": "JAX",
+      "pos": "RB",
+      "gp": 1,
+      "raw": 0,
+      "pen": 14,
+      "truePen": 1,
+      "saved": 0,
+      "total": 280,
+      "ppg": 20
+    },
+    {
       "id": "13392",
       "name": "Jeff Caldwell",
       "team": "KC",
@@ -9168,6 +9181,19 @@
       "ppg": 20
     },
     {
+      "id": "13597",
+      "name": "Matthew Caldwell",
+      "team": "LAR",
+      "pos": "QB",
+      "gp": 1,
+      "raw": 0,
+      "pen": 14,
+      "truePen": 1,
+      "saved": 0,
+      "total": 280,
+      "ppg": 20
+    },
+    {
       "id": "13621",
       "name": "Dillon Bell",
       "team": "CLE",
@@ -9209,7 +9235,7 @@
     {
       "id": "13827",
       "name": "Tanner Arkin",
-      "team": "NE",
+      "team": "GB",
       "pos": "TE",
       "gp": 5,
       "raw": 0,
