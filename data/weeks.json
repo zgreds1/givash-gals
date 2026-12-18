@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:22:51.561Z",
+  "generatedAt": "2026-12-18T11:57:47.905Z",
   "weeks": [
     {
       "week": 1,
@@ -2752,20 +2752,20 @@
     },
     {
       "week": 15,
-      "played": false,
+      "played": true,
       "degenerate": false,
-      "median": 0,
+      "median": 22.7,
       "medianPool": [
-        20,
-        0,
-        0,
+        41.04,
+        23.1,
+        22.3,
         0
       ],
       "teams": {
         "1": {
-          "raw": 0,
-          "adjusted": 0,
-          "inPlay": 0,
+          "raw": 23.1,
+          "adjusted": 23.1,
+          "inPlay": 23.1,
           "penalties": [
             {
               "playerId": "11292",
@@ -2788,12 +2788,6 @@
             {
               "playerId": "6039",
               "name": "Ty Johnson",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "13414",
-              "name": "Kaelon Black",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -2877,12 +2871,12 @@
             }
           ],
           "settledPenalties": 0,
-          "yetToPlay": 19
+          "yetToPlay": 17
         },
         "2": {
-          "raw": 0,
-          "adjusted": 0,
-          "inPlay": 0,
+          "raw": 9.2,
+          "adjusted": 9.2,
+          "inPlay": 9.2,
           "penalties": [
             {
               "playerId": "11557",
@@ -2939,12 +2933,6 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "9754",
-              "name": "Quentin Johnston",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "12542",
               "name": "Efton Chism III",
               "reason": "zeroed",
@@ -2994,22 +2982,16 @@
             }
           ],
           "settledPenalties": 0,
-          "yetToPlay": 19
+          "yetToPlay": 18
         },
         "3": {
-          "raw": 0,
-          "adjusted": 0,
-          "inPlay": 0,
+          "raw": 21.04,
+          "adjusted": 41.04,
+          "inPlay": 41.04,
           "penalties": [
             {
               "playerId": "829",
               "name": "Andy Dalton",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "6797",
-              "name": "Justin Herbert",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3074,22 +3056,10 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "12493",
-              "name": "Oronde Gadsden",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "9511",
-              "name": "Keaton Mitchell",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "12509",
               "name": "Tre' Harris",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "12535",
@@ -3110,8 +3080,8 @@
               "phase": "upcoming"
             }
           ],
-          "settledPenalties": 0,
-          "yetToPlay": 19
+          "settledPenalties": 1,
+          "yetToPlay": 15
         },
         "4": {
           "raw": 0,
@@ -3231,9 +3201,9 @@
           "yetToPlay": 19
         },
         "5": {
-          "raw": 0,
-          "adjusted": 20,
-          "inPlay": 20,
+          "raw": 2.3,
+          "adjusted": 22.3,
+          "inPlay": 22.3,
           "penalties": [
             {
               "playerId": "12522",
@@ -3274,12 +3244,6 @@
             {
               "playerId": "8132",
               "name": "Tyler Allgeier",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "1479",
-              "name": "Keenan Allen",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3345,7 +3309,7 @@
             }
           ],
           "settledPenalties": 1,
-          "yetToPlay": 18
+          "yetToPlay": 17
         }
       },
       "matchups": [
@@ -3355,7 +3319,7 @@
             1,
             4
           ],
-          "winner": null
+          "winner": 4
         },
         {
           "type": "h2h",
@@ -3363,13 +3327,13 @@
             3,
             5
           ],
-          "winner": 3
+          "winner": 5
         },
         {
           "type": "median",
           "rosterId": 2,
-          "line": 0,
-          "result": "T"
+          "line": 22.7,
+          "result": "W"
         }
       ]
     }
