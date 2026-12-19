@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:57:47.905Z",
+  "generatedAt": "2026-12-19T11:28:29.721Z",
   "season": "2026",
   "rows": [
     {
@@ -6087,6 +6087,19 @@
       "ppg": 13.71
     },
     {
+      "id": "11439",
+      "name": "Jaleel McLaughlin",
+      "team": "—",
+      "pos": "RB",
+      "gp": 8,
+      "raw": 16.6,
+      "pen": 11,
+      "truePen": 5,
+      "saved": 0,
+      "total": 236.6,
+      "ppg": 14.58
+    },
+    {
       "id": "11596",
       "name": "Ben Sinnott",
       "team": "WAS",
@@ -6995,19 +7008,6 @@
       "saved": 0,
       "total": 256,
       "ppg": 8
-    },
-    {
-      "id": "11439",
-      "name": "Jaleel McLaughlin",
-      "team": "LAC",
-      "pos": "RB",
-      "gp": 8,
-      "raw": 16.6,
-      "pen": 12,
-      "truePen": 5,
-      "saved": 0,
-      "total": 256.6,
-      "ppg": 14.58
     },
     {
       "id": "11588",
