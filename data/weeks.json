@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:57:47.905Z",
+  "generatedAt": "2026-12-20T20:30:10.993Z",
   "weeks": [
     {
       "week": 1,
@@ -2754,18 +2754,18 @@
       "week": 15,
       "played": true,
       "degenerate": false,
-      "median": 22.7,
+      "median": 84.07,
       "medianPool": [
-        41.04,
-        23.1,
-        22.3,
-        0
+        127.48,
+        87.96,
+        80.18,
+        47.1
       ],
       "teams": {
         "1": {
-          "raw": 23.1,
-          "adjusted": 23.1,
-          "inPlay": 23.1,
+          "raw": 107.48,
+          "adjusted": 127.48,
+          "inPlay": 167.48,
           "penalties": [
             {
               "playerId": "11292",
@@ -2774,46 +2774,16 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "11565",
-              "name": "J.J. McCarthy",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11562",
-              "name": "Spencer Rattler",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "6039",
-              "name": "Ty Johnson",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "6918",
               "name": "Salvon Ahmed",
               "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11643",
-              "name": "Jaylen Wright",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "11834",
               "name": "Devaughn Vele",
               "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12499",
-              "name": "Elic Ayomanor",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "5045",
@@ -2822,83 +2792,23 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "13294",
-              "name": "Makai Lemon",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "8172",
-              "name": "Greg Dulcich",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "4993",
               "name": "Mike Gesicki",
               "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11577",
-              "name": "Will Shipley",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "4663",
-              "name": "Austin Ekeler",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11579",
-              "name": "Audric Estime",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "2359",
-              "name": "Ameer Abdullah",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11653",
-              "name": "Charlie Smyth",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             }
           ],
-          "settledPenalties": 0,
-          "yetToPlay": 17
+          "settledPenalties": 1,
+          "yetToPlay": 2
         },
         "2": {
-          "raw": 9.2,
-          "adjusted": 9.2,
-          "inPlay": 9.2,
+          "raw": 59.86,
+          "adjusted": 79.86,
+          "inPlay": 119.86,
           "penalties": [
-            {
-              "playerId": "11557",
-              "name": "Joe Milton",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "4972",
-              "name": "Mason Rudolph",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
             {
               "playerId": "1166",
               "name": "Kirk Cousins",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12469",
-              "name": "Dylan Sampson",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -2918,7 +2828,7 @@
               "playerId": "6130",
               "name": "Devin Singletary",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "11624",
@@ -2930,11 +2840,11 @@
               "playerId": "4037",
               "name": "Chris Godwin Jr.",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
-              "playerId": "12542",
-              "name": "Efton Chism III",
+              "playerId": "13276",
+              "name": "Omar Cooper Jr.",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -2945,26 +2855,8 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "13349",
-              "name": "Eli Stowers",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "10219",
-              "name": "Chris Rodriguez Jr.",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "9500",
               "name": "Josh Downs",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12485",
-              "name": "Tez Johnson",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -2972,86 +2864,44 @@
               "playerId": "8223",
               "name": "Velus Jones Jr.",
               "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "5095",
-              "name": "Daniel Carlson",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             }
           ],
-          "settledPenalties": 0,
-          "yetToPlay": 18
+          "settledPenalties": 1,
+          "yetToPlay": 7
         },
         "3": {
-          "raw": 21.04,
-          "adjusted": 41.04,
-          "inPlay": 41.04,
+          "raw": 67.96,
+          "adjusted": 87.96,
+          "inPlay": 167.96,
           "penalties": [
-            {
-              "playerId": "829",
-              "name": "Andy Dalton",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "9229",
-              "name": "Anthony Richardson Sr.",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11575",
-              "name": "Ray Davis",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12531",
-              "name": "Trevor Etienne",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
             {
               "playerId": "11199",
               "name": "Emari Demercado",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "12504",
               "name": "Kaleb Johnson",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "13333",
               "name": "Deion Burks",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
-              "playerId": "13293",
-              "name": "Ja'Kobi Lane",
+              "playerId": "6783",
+              "name": "Jerry Jeudy",
               "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "7090",
-              "name": "Darnell Mooney",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "13413",
               "name": "Cyrus Allen",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12473",
-              "name": "Mitchell Evans",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3066,27 +2916,15 @@
               "name": "Isaac TeSlaa",
               "reason": "zeroed",
               "phase": "upcoming"
-            },
-            {
-              "playerId": "3155",
-              "name": "Laquon Treadwell",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11261",
-              "name": "Andre Szmyt",
-              "reason": "zeroed",
-              "phase": "upcoming"
             }
           ],
           "settledPenalties": 1,
-          "yetToPlay": 15
+          "yetToPlay": 2
         },
         "4": {
-          "raw": 0,
-          "adjusted": 0,
-          "inPlay": 0,
+          "raw": 27.1,
+          "adjusted": 47.1,
+          "inPlay": 87.1,
           "penalties": [
             {
               "playerId": "4046",
@@ -3098,7 +2936,7 @@
               "playerId": "5870",
               "name": "Daniel Jones",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "1373",
@@ -3113,20 +2951,8 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "11655",
-              "name": "Tyrone Tracy Jr.",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "13305",
               "name": "Mike Washington Jr.",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "4035",
-              "name": "Alvin Kamara",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3134,47 +2960,11 @@
               "playerId": "7571",
               "name": "Rashod Bateman",
               "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "13346",
-              "name": "Denzel Boston",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "4981",
-              "name": "Calvin Ridley",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "13317",
-              "name": "Ted Hurst III",
-              "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "live"
             },
             {
               "playerId": "8110",
               "name": "Jake Ferguson",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "11603",
-              "name": "AJ Barner",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "13298",
-              "name": "KC Concepcion Jr.",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12474",
-              "name": "Woody Marks",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3188,7 +2978,7 @@
               "playerId": "6826",
               "name": "Cole Kmet",
               "reason": "zeroed",
-              "phase": "upcoming"
+              "phase": "final"
             },
             {
               "playerId": "3678",
@@ -3197,20 +2987,14 @@
               "phase": "upcoming"
             }
           ],
-          "settledPenalties": 0,
-          "yetToPlay": 19
+          "settledPenalties": 1,
+          "yetToPlay": 8
         },
         "5": {
-          "raw": 2.3,
-          "adjusted": 22.3,
-          "inPlay": 22.3,
+          "raw": 60.18,
+          "adjusted": 80.18,
+          "inPlay": 80.18,
           "penalties": [
-            {
-              "playerId": "12522",
-              "name": "Cam Ward",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
             {
               "playerId": "96",
               "name": "Aaron Rodgers",
@@ -3218,20 +3002,8 @@
               "phase": "final"
             },
             {
-              "playerId": "2306",
-              "name": "Jameis Winston",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "6931",
               "name": "DeeJay Dallas",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "8136",
-              "name": "Rachaad White",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3248,26 +3020,8 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "13394",
-              "name": "Josh Cameron",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "10218",
-              "name": "Xavier Hutchinson",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "9494",
               "name": "Marvin Mims Jr.",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "12502",
-              "name": "Gunnar Helm",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3284,20 +3038,8 @@
               "phase": "upcoming"
             },
             {
-              "playerId": "7694",
-              "name": "Tommy Tremble",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
               "playerId": "13330",
               "name": "Kenyon Sadiq",
-              "reason": "zeroed",
-              "phase": "upcoming"
-            },
-            {
-              "playerId": "3634",
-              "name": "Kalif Raymond",
               "reason": "zeroed",
               "phase": "upcoming"
             },
@@ -3309,7 +3051,7 @@
             }
           ],
           "settledPenalties": 1,
-          "yetToPlay": 17
+          "yetToPlay": 9
         }
       },
       "matchups": [
@@ -3332,7 +3074,7 @@
         {
           "type": "median",
           "rosterId": 2,
-          "line": 22.7,
+          "line": 84.07,
           "result": "W"
         }
       ]
