@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:17:17.283Z",
+  "generatedAt": "2026-12-21T04:10:50.633Z",
   "ghostRosterId": 6,
   "teams": {
     "1": "LilDaveIII",
@@ -55,12 +55,12 @@
     },
     {
       "rosterId": 3,
-      "w": 7,
-      "l": 8,
+      "w": 8,
+      "l": 7,
       "t": 0,
       "gp": 15,
-      "adjPF": 2506.62,
-      "rawPF": 1506.62,
+      "adjPF": 2507.92,
+      "rawPF": 1507.92,
       "settledPenalties": 50,
       "median": {
         "w": 0,
@@ -68,24 +68,7 @@
         "t": 0
       },
       "unresolvedTie": false,
-      "winPct": 0.4666666666666667
-    },
-    {
-      "rosterId": 5,
-      "w": 6,
-      "l": 9,
-      "t": 0,
-      "gp": 15,
-      "adjPF": 2835.52,
-      "rawPF": 1515.52,
-      "settledPenalties": 66,
-      "median": {
-        "w": 2,
-        "l": 1,
-        "t": 0
-      },
-      "unresolvedTie": false,
-      "winPct": 0.4
+      "winPct": 0.5333333333333333
     },
     {
       "rosterId": 2,
@@ -93,12 +76,29 @@
       "l": 10,
       "t": 0,
       "gp": 15,
-      "adjPF": 2671.3,
-      "rawPF": 1531.3,
+      "adjPF": 2683.58,
+      "rawPF": 1543.58,
       "settledPenalties": 57,
       "median": {
         "w": 0,
         "l": 3,
+        "t": 0
+      },
+      "unresolvedTie": false,
+      "winPct": 0.3333333333333333
+    },
+    {
+      "rosterId": 5,
+      "w": 5,
+      "l": 10,
+      "t": 0,
+      "gp": 15,
+      "adjPF": 2855.52,
+      "rawPF": 1515.52,
+      "settledPenalties": 67,
+      "median": {
+        "w": 2,
+        "l": 1,
         "t": 0
       },
       "unresolvedTie": false,
@@ -110,9 +110,9 @@
       "l": 10,
       "t": 0,
       "gp": 15,
-      "adjPF": 2938.12,
-      "rawPF": 1478.12,
-      "settledPenalties": 73,
+      "adjPF": 2959.12,
+      "rawPF": 1479.12,
+      "settledPenalties": 74,
       "median": {
         "w": 2,
         "l": 1,

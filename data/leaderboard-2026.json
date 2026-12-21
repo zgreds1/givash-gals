@@ -1,20 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:17:17.283Z",
+  "generatedAt": "2026-12-21T04:10:50.633Z",
   "season": "2026",
   "rows": [
-    {
-      "id": "11729",
-      "name": "Sione Vaki",
-      "team": "DET",
-      "pos": "RB",
-      "gp": 13,
-      "raw": 43.3,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 63.3,
-      "ppg": 3.33
-    },
     {
       "id": "DAL",
       "name": "Dallas Cowboys",
@@ -133,6 +120,19 @@
       "ppg": 3.25
     },
     {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "team": "DET",
+      "pos": "RB",
+      "gp": 13,
+      "raw": 43.3,
+      "pen": 2,
+      "truePen": 0,
+      "saved": 0,
+      "total": 83.3,
+      "ppg": 3.33
+    },
+    {
       "id": "11643",
       "name": "Jaylen Wright",
       "team": "MIA",
@@ -209,19 +209,6 @@
       "saved": 0,
       "total": 91.6,
       "ppg": 5.11
-    },
-    {
-      "id": "6931",
-      "name": "DeeJay Dallas",
-      "team": "MIN",
-      "pos": "RB",
-      "gp": 13,
-      "raw": 12.1,
-      "pen": 4,
-      "truePen": 3,
-      "saved": 0,
-      "total": 92.1,
-      "ppg": 5.55
     },
     {
       "id": "11575",
@@ -393,19 +380,6 @@
       "ppg": 5.93
     },
     {
-      "id": "11627",
-      "name": "Troy Franklin",
-      "team": "DEN",
-      "pos": "WR",
-      "gp": 14,
-      "raw": 24.2,
-      "pen": 4,
-      "truePen": 3,
-      "saved": 0,
-      "total": 104.2,
-      "ppg": 6.01
-    },
-    {
       "id": "5001",
       "name": "Dalton Schultz",
       "team": "HOU",
@@ -445,19 +419,6 @@
       "ppg": 6.14
     },
     {
-      "id": "DET",
-      "name": "Detroit Lions",
-      "team": "DET",
-      "pos": "DEF",
-      "gp": 13,
-      "raw": 86,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 106,
-      "ppg": 6.62
-    },
-    {
       "id": "9479",
       "name": "Darnell Washington",
       "team": "PIT",
@@ -484,6 +445,19 @@
       "ppg": 6.2
     },
     {
+      "id": "LV",
+      "name": "Las Vegas Raiders",
+      "team": "LV",
+      "pos": "DEF",
+      "gp": 14,
+      "raw": 87,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 107,
+      "ppg": 6.21
+    },
+    {
       "id": "13294",
       "name": "Makai Lemon",
       "team": "PHI",
@@ -508,19 +482,6 @@
       "saved": 0,
       "total": 108,
       "ppg": 6.77
-    },
-    {
-      "id": "LV",
-      "name": "Las Vegas Raiders",
-      "team": "LV",
-      "pos": "DEF",
-      "gp": 14,
-      "raw": 88,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 108,
-      "ppg": 6.29
     },
     {
       "id": "BUF",
@@ -640,6 +601,19 @@
       "ppg": 5.43
     },
     {
+      "id": "6931",
+      "name": "DeeJay Dallas",
+      "team": "MIN",
+      "pos": "RB",
+      "gp": 14,
+      "raw": 12.1,
+      "pen": 5,
+      "truePen": 4,
+      "saved": 0,
+      "total": 112.1,
+      "ppg": 6.58
+    },
+    {
       "id": "12713",
       "name": "Andy Borregales",
       "team": "NE",
@@ -664,6 +638,19 @@
       "saved": 0,
       "total": 114,
       "ppg": 6.71
+    },
+    {
+      "id": "11627",
+      "name": "Troy Franklin",
+      "team": "DEN",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 34.3,
+      "pen": 4,
+      "truePen": 3,
+      "saved": 0,
+      "total": 114.3,
+      "ppg": 6.74
     },
     {
       "id": "8210",
@@ -825,6 +812,19 @@
       "id": "CLE",
       "name": "Cleveland Browns",
       "team": "CLE",
+      "pos": "DEF",
+      "gp": 14,
+      "raw": 101,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 121,
+      "ppg": 7.21
+    },
+    {
+      "id": "DET",
+      "name": "Detroit Lions",
+      "team": "DET",
       "pos": "DEF",
       "gp": 14,
       "raw": 101,
@@ -1004,32 +1004,6 @@
       "ppg": 7.56
     },
     {
-      "id": "10859",
-      "name": "Sam LaPorta",
-      "team": "DET",
-      "pos": "TE",
-      "gp": 13,
-      "raw": 105.9,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 125.9,
-      "ppg": 8.15
-    },
-    {
-      "id": "DEN",
-      "name": "Denver Broncos",
-      "team": "DEN",
-      "pos": "DEF",
-      "gp": 14,
-      "raw": 106,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 126,
-      "ppg": 7.57
-    },
-    {
       "id": "4195",
       "name": "Jake Elliott",
       "team": "PHI",
@@ -1080,6 +1054,19 @@
       "saved": 0,
       "total": 128,
       "ppg": 6.77
+    },
+    {
+      "id": "DEN",
+      "name": "Denver Broncos",
+      "team": "DEN",
+      "pos": "DEF",
+      "gp": 14,
+      "raw": 108,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 128,
+      "ppg": 7.71
     },
     {
       "id": "8180",
@@ -1145,6 +1132,19 @@
       "saved": 0,
       "total": 129.6,
       "ppg": 7.83
+    },
+    {
+      "id": "10859",
+      "name": "Sam LaPorta",
+      "team": "DET",
+      "pos": "TE",
+      "gp": 14,
+      "raw": 109.7,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 129.7,
+      "ppg": 7.84
     },
     {
       "id": "7553",
@@ -1238,19 +1238,6 @@
       "ppg": 8.01
     },
     {
-      "id": "4066",
-      "name": "Evan Engram",
-      "team": "DEN",
-      "pos": "TE",
-      "gp": 14,
-      "raw": 52.6,
-      "pen": 4,
-      "truePen": 3,
-      "saved": 0,
-      "total": 132.6,
-      "ppg": 8.04
-    },
-    {
       "id": "JAX",
       "name": "Jacksonville Jaguars",
       "team": "JAX",
@@ -1275,19 +1262,6 @@
       "saved": 1,
       "total": 133.8,
       "ppg": 6.15
-    },
-    {
-      "id": "3678",
-      "name": "Wil Lutz",
-      "team": "DEN",
-      "pos": "K",
-      "gp": 14,
-      "raw": 114,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 134,
-      "ppg": 8.14
     },
     {
       "id": "4037",
@@ -1342,6 +1316,19 @@
       "ppg": 8.2
     },
     {
+      "id": "3678",
+      "name": "Wil Lutz",
+      "team": "DEN",
+      "pos": "K",
+      "gp": 14,
+      "raw": 115,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 135,
+      "ppg": 8.21
+    },
+    {
       "id": "6528",
       "name": "Joey Slye",
       "team": "TEN",
@@ -1366,6 +1353,19 @@
       "saved": 0,
       "total": 135,
       "ppg": 8.21
+    },
+    {
+      "id": "4066",
+      "name": "Evan Engram",
+      "team": "DEN",
+      "pos": "TE",
+      "gp": 14,
+      "raw": 55.1,
+      "pen": 4,
+      "truePen": 3,
+      "saved": 0,
+      "total": 135.1,
+      "ppg": 8.22
     },
     {
       "id": "13346",
@@ -1470,19 +1470,6 @@
       "saved": 0,
       "total": 136.9,
       "ppg": 5.17
-    },
-    {
-      "id": "11539",
-      "name": "Jake Bates",
-      "team": "DET",
-      "pos": "K",
-      "gp": 13,
-      "raw": 117,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 137,
-      "ppg": 9
     },
     {
       "id": "13299",
@@ -1810,19 +1797,6 @@
       "ppg": 4.61
     },
     {
-      "id": "11792",
-      "name": "Will Reichard",
-      "team": "MIN",
-      "pos": "K",
-      "gp": 13,
-      "raw": 127,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 1,
-      "total": 147,
-      "ppg": 9.77
-    },
-    {
       "id": "8181",
       "name": "Connor Heyward",
       "team": "LV",
@@ -1862,6 +1836,19 @@
       "ppg": 9.11
     },
     {
+      "id": "11539",
+      "name": "Jake Bates",
+      "team": "DET",
+      "pos": "K",
+      "gp": 14,
+      "raw": 128,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 148,
+      "ppg": 9.14
+    },
+    {
       "id": "13833",
       "name": "Dominic Zvada",
       "team": "NYG",
@@ -1899,19 +1886,6 @@
       "saved": 0,
       "total": 148.3,
       "ppg": 6.21
-    },
-    {
-      "id": "5844",
-      "name": "T.J. Hockenson",
-      "team": "MIN",
-      "pos": "TE",
-      "gp": 12,
-      "raw": 108.7,
-      "pen": 2,
-      "truePen": 0,
-      "saved": 0,
-      "total": 148.7,
-      "ppg": 9.06
     },
     {
       "id": "13320",
@@ -1990,19 +1964,6 @@
       "saved": 0,
       "total": 150,
       "ppg": 9.29
-    },
-    {
-      "id": "4199",
-      "name": "Aaron Jones Sr.",
-      "team": "MIN",
-      "pos": "RB",
-      "gp": 13,
-      "raw": 130.2,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 150.2,
-      "ppg": 10.02
     },
     {
       "id": "4993",
@@ -2135,19 +2096,6 @@
       "ppg": 7.76
     },
     {
-      "id": "7891",
-      "name": "Brock Wright",
-      "team": "DET",
-      "pos": "TE",
-      "gp": 13,
-      "raw": 13.6,
-      "pen": 7,
-      "truePen": 6,
-      "saved": 0,
-      "total": 153.6,
-      "ppg": 10.28
-    },
-    {
       "id": "7922",
       "name": "Riley Patterson",
       "team": "—",
@@ -2159,6 +2107,19 @@
       "saved": 0,
       "total": 154,
       "ppg": 6
+    },
+    {
+      "id": "11792",
+      "name": "Will Reichard",
+      "team": "MIN",
+      "pos": "K",
+      "gp": 14,
+      "raw": 134,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 1,
+      "total": 154,
+      "ppg": 9.57
     },
     {
       "id": "8122",
@@ -2198,6 +2159,19 @@
       "saved": 0,
       "total": 156,
       "ppg": 6.22
+    },
+    {
+      "id": "4199",
+      "name": "Aaron Jones Sr.",
+      "team": "MIN",
+      "pos": "RB",
+      "gp": 14,
+      "raw": 136.4,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 156.4,
+      "ppg": 9.74
     },
     {
       "id": "11370",
@@ -2330,6 +2304,19 @@
       "ppg": 9.97
     },
     {
+      "id": "5844",
+      "name": "T.J. Hockenson",
+      "team": "MIN",
+      "pos": "TE",
+      "gp": 13,
+      "raw": 120.1,
+      "pen": 2,
+      "truePen": 0,
+      "saved": 0,
+      "total": 160.1,
+      "ppg": 9.24
+    },
+    {
       "id": "7042",
       "name": "Tyler Bass",
       "team": "BUF",
@@ -2408,19 +2395,6 @@
       "ppg": 9.46
     },
     {
-      "id": "MIN",
-      "name": "Minnesota Vikings",
-      "team": "MIN",
-      "pos": "DEF",
-      "gp": 13,
-      "raw": 143,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 163,
-      "ppg": 11
-    },
-    {
       "id": "11631",
       "name": "Brian Thomas Jr.",
       "team": "JAX",
@@ -2473,6 +2447,19 @@
       "ppg": 8.66
     },
     {
+      "id": "MIN",
+      "name": "Minnesota Vikings",
+      "team": "MIN",
+      "pos": "DEF",
+      "gp": 14,
+      "raw": 144,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 164,
+      "ppg": 10.29
+    },
+    {
       "id": "8025",
       "name": "Adam Prentice",
       "team": "DEN",
@@ -2497,19 +2484,6 @@
       "saved": 0,
       "total": 164.6,
       "ppg": 10.33
-    },
-    {
-      "id": "12496",
-      "name": "Tai Felton",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 13,
-      "raw": 24.7,
-      "pen": 7,
-      "truePen": 6,
-      "saved": 0,
-      "total": 164.7,
-      "ppg": 11.13
     },
     {
       "id": "7562",
@@ -2551,6 +2525,19 @@
       "ppg": 10.39
     },
     {
+      "id": "12496",
+      "name": "Tai Felton",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 25.8,
+      "pen": 7,
+      "truePen": 6,
+      "saved": 0,
+      "total": 165.8,
+      "ppg": 10.41
+    },
+    {
       "id": "3451",
       "name": "Ka'imi Fairbairn",
       "team": "HOU",
@@ -2562,19 +2549,6 @@
       "saved": 0,
       "total": 166,
       "ppg": 10.43
-    },
-    {
-      "id": "12535",
-      "name": "Isaac TeSlaa",
-      "team": "DET",
-      "pos": "WR",
-      "gp": 13,
-      "raw": 46,
-      "pen": 6,
-      "truePen": 5,
-      "saved": 0,
-      "total": 166,
-      "ppg": 11.23
     },
     {
       "id": "4177",
@@ -2627,6 +2601,19 @@
       "saved": 0,
       "total": 167,
       "ppg": 8.92
+    },
+    {
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "team": "DET",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 47.3,
+      "pen": 6,
+      "truePen": 5,
+      "saved": 0,
+      "total": 167.3,
+      "ppg": 10.52
     },
     {
       "id": "12048",
@@ -2824,32 +2811,6 @@
       "ppg": 10.77
     },
     {
-      "id": "8408",
-      "name": "Jordan Mason",
-      "team": "MIN",
-      "pos": "RB",
-      "gp": 9,
-      "raw": 71,
-      "pen": 5,
-      "truePen": 0,
-      "saved": 0,
-      "total": 171,
-      "ppg": 7.89
-    },
-    {
-      "id": "13075",
-      "name": "Myles Price",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 11,
-      "raw": 31.1,
-      "pen": 7,
-      "truePen": 4,
-      "saved": 0,
-      "total": 171.1,
-      "ppg": 10.1
-    },
-    {
       "id": "12472",
       "name": "Raheim Sanders",
       "team": "CLE",
@@ -2993,6 +2954,45 @@
       "ppg": 10.96
     },
     {
+      "id": "7891",
+      "name": "Brock Wright",
+      "team": "DET",
+      "pos": "TE",
+      "gp": 14,
+      "raw": 13.6,
+      "pen": 8,
+      "truePen": 7,
+      "saved": 0,
+      "total": 173.6,
+      "ppg": 10.97
+    },
+    {
+      "id": "8408",
+      "name": "Jordan Mason",
+      "team": "MIN",
+      "pos": "RB",
+      "gp": 10,
+      "raw": 74.3,
+      "pen": 5,
+      "truePen": 0,
+      "saved": 0,
+      "total": 174.3,
+      "ppg": 7.43
+    },
+    {
+      "id": "13075",
+      "name": "Myles Price",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 12,
+      "raw": 35.5,
+      "pen": 7,
+      "truePen": 4,
+      "saved": 0,
+      "total": 175.5,
+      "ppg": 9.63
+    },
+    {
       "id": "7611",
       "name": "Rhamondre Stevenson",
       "team": "NE",
@@ -3004,19 +3004,6 @@
       "saved": 0,
       "total": 175.8,
       "ppg": 11.98
-    },
-    {
-      "id": "9756",
-      "name": "Jordan Addison",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 9,
-      "raw": 57,
-      "pen": 6,
-      "truePen": 1,
-      "saved": 0,
-      "total": 177,
-      "ppg": 8.56
     },
     {
       "id": "12505",
@@ -3069,19 +3056,6 @@
       "saved": 0,
       "total": 178.3,
       "ppg": 8.94
-    },
-    {
-      "id": "8148",
-      "name": "Jameson Williams",
-      "team": "DET",
-      "pos": "WR",
-      "gp": 13,
-      "raw": 158.4,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 178.4,
-      "ppg": 12.18
     },
     {
       "id": "12542",
@@ -3175,19 +3149,6 @@
       "ppg": 11.51
     },
     {
-      "id": "12700",
-      "name": "Gavin Bartholomew",
-      "team": "MIN",
-      "pos": "TE",
-      "gp": 13,
-      "raw": 21.5,
-      "pen": 8,
-      "truePen": 7,
-      "saved": 0,
-      "total": 181.5,
-      "ppg": 12.42
-    },
-    {
       "id": "13477",
       "name": "Colbie Young",
       "team": "CIN",
@@ -3238,19 +3199,6 @@
       "saved": 0,
       "total": 182.1,
       "ppg": 11.58
-    },
-    {
-      "id": "11563",
-      "name": "Bo Nix",
-      "team": "DEN",
-      "pos": "QB",
-      "gp": 14,
-      "raw": 162.48,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 182.48,
-      "ppg": 11.61
     },
     {
       "id": "13282",
@@ -3357,30 +3305,17 @@
       "ppg": 11.93
     },
     {
-      "id": "5133",
-      "name": "Tyler Conklin",
-      "team": "DET",
-      "pos": "TE",
-      "gp": 11,
-      "raw": 7.4,
-      "pen": 9,
-      "truePen": 6,
-      "saved": 0,
-      "total": 187.4,
-      "ppg": 11.58
-    },
-    {
       "id": "421",
       "name": "Matthew Stafford",
       "team": "LAR",
       "pos": "QB",
       "gp": 14,
-      "raw": 167.6,
+      "raw": 167.5,
       "pen": 1,
       "truePen": 0,
       "saved": 0,
-      "total": 187.6,
-      "ppg": 11.97
+      "total": 187.5,
+      "ppg": 11.96
     },
     {
       "id": "4217",
@@ -3487,6 +3422,19 @@
       "ppg": 12.07
     },
     {
+      "id": "8148",
+      "name": "Jameson Williams",
+      "team": "DET",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 169.2,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 189.2,
+      "ppg": 12.09
+    },
+    {
       "id": "12529",
       "name": "TreVeyon Henderson",
       "team": "NE",
@@ -3511,6 +3459,32 @@
       "saved": 0,
       "total": 189.3,
       "ppg": 11.48
+    },
+    {
+      "id": "11563",
+      "name": "Bo Nix",
+      "team": "DEN",
+      "pos": "QB",
+      "gp": 14,
+      "raw": 169.38,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 189.38,
+      "ppg": 12.1
+    },
+    {
+      "id": "5133",
+      "name": "Tyler Conklin",
+      "team": "DET",
+      "pos": "TE",
+      "gp": 12,
+      "raw": 9.4,
+      "pen": 9,
+      "truePen": 6,
+      "saved": 0,
+      "total": 189.4,
+      "ppg": 10.78
     },
     {
       "id": "10871",
@@ -3563,19 +3537,6 @@
       "saved": 0,
       "total": 191.3,
       "ppg": 9.13
-    },
-    {
-      "id": "13121",
-      "name": "Ben Yurosek",
-      "team": "MIN",
-      "pos": "TE",
-      "gp": 9,
-      "raw": 11.6,
-      "pen": 9,
-      "truePen": 4,
-      "saved": 0,
-      "total": 191.6,
-      "ppg": 10.18
     },
     {
       "id": "11292",
@@ -3734,6 +3695,19 @@
       "ppg": 9.39
     },
     {
+      "id": "13121",
+      "name": "Ben Yurosek",
+      "team": "MIN",
+      "pos": "TE",
+      "gp": 10,
+      "raw": 14.1,
+      "pen": 9,
+      "truePen": 4,
+      "saved": 0,
+      "total": 194.1,
+      "ppg": 9.41
+    },
+    {
       "id": "13420",
       "name": "Bryce Lance",
       "team": "NO",
@@ -3799,6 +3773,19 @@
       "ppg": 9.55
     },
     {
+      "id": "9756",
+      "name": "Jordan Addison",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 10,
+      "raw": 75.6,
+      "pen": 6,
+      "truePen": 1,
+      "saved": 0,
+      "total": 195.6,
+      "ppg": 9.56
+    },
+    {
       "id": "11435",
       "name": "Emanuel Wilson",
       "team": "SEA",
@@ -3836,32 +3823,6 @@
       "saved": 0,
       "total": 196.3,
       "ppg": 12.59
-    },
-    {
-      "id": "6794",
-      "name": "Justin Jefferson",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 12,
-      "raw": 156.4,
-      "pen": 2,
-      "truePen": 0,
-      "saved": 0,
-      "total": 196.4,
-      "ppg": 13.03
-    },
-    {
-      "id": "1166",
-      "name": "Kirk Cousins",
-      "team": "MIN",
-      "pos": "QB",
-      "gp": 14,
-      "raw": 196.54,
-      "pen": 0,
-      "truePen": 0,
-      "saved": 0,
-      "total": 196.54,
-      "ppg": 14.04
     },
     {
       "id": "12495",
@@ -3942,19 +3903,6 @@
       "ppg": 11.48
     },
     {
-      "id": "7039",
-      "name": "Cody White",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 13,
-      "raw": 37.9,
-      "pen": 8,
-      "truePen": 7,
-      "saved": 0,
-      "total": 197.9,
-      "ppg": 13.68
-    },
-    {
       "id": "13293",
       "name": "Ja'Kobi Lane",
       "team": "BAL",
@@ -4007,6 +3955,19 @@
       "ppg": 12.27
     },
     {
+      "id": "7039",
+      "name": "Cody White",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 40.5,
+      "pen": 8,
+      "truePen": 7,
+      "saved": 0,
+      "total": 200.5,
+      "ppg": 12.89
+    },
+    {
       "id": "8207",
       "name": "Tyler Goodson",
       "team": "DAL",
@@ -4031,19 +3992,6 @@
       "saved": 0,
       "total": 200.9,
       "ppg": 10.11
-    },
-    {
-      "id": "11586",
-      "name": "Blake Corum",
-      "team": "LAR",
-      "pos": "RB",
-      "gp": 14,
-      "raw": 180.9,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 200.9,
-      "ppg": 12.92
     },
     {
       "id": "10937",
@@ -4083,6 +4031,32 @@
       "saved": 0,
       "total": 201.5,
       "ppg": 7.69
+    },
+    {
+      "id": "11586",
+      "name": "Blake Corum",
+      "team": "LAR",
+      "pos": "RB",
+      "gp": 14,
+      "raw": 181.5,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 201.5,
+      "ppg": 12.96
+    },
+    {
+      "id": "12700",
+      "name": "Gavin Bartholomew",
+      "team": "MIN",
+      "pos": "TE",
+      "gp": 13,
+      "raw": 21.5,
+      "pen": 9,
+      "truePen": 7,
+      "saved": 0,
+      "total": 201.5,
+      "ppg": 12.42
     },
     {
       "id": "12483",
@@ -4150,19 +4124,6 @@
       "ppg": 9.23
     },
     {
-      "id": "13347",
-      "name": "Demond Claiborne",
-      "team": "MIN",
-      "pos": "RB",
-      "gp": 4,
-      "raw": 3.1,
-      "pen": 10,
-      "truePen": 0,
-      "saved": 0,
-      "total": 203.1,
-      "ppg": 0.78
-    },
-    {
       "id": "11616",
       "name": "Jacob Cowing",
       "team": "SF",
@@ -4200,6 +4161,19 @@
       "saved": 0,
       "total": 205,
       "ppg": 12.08
+    },
+    {
+      "id": "1166",
+      "name": "Kirk Cousins",
+      "team": "MIN",
+      "pos": "QB",
+      "gp": 15,
+      "raw": 205.52,
+      "pen": 0,
+      "truePen": 0,
+      "saved": 0,
+      "total": 205.52,
+      "ppg": 13.7
     },
     {
       "id": "12469",
@@ -4306,19 +4280,6 @@
       "ppg": 9.64
     },
     {
-      "id": "12489",
-      "name": "RJ Harvey",
-      "team": "DEN",
-      "pos": "RB",
-      "gp": 9,
-      "raw": 87.4,
-      "pen": 6,
-      "truePen": 0,
-      "saved": 0,
-      "total": 207.4,
-      "ppg": 9.71
-    },
-    {
       "id": "8137",
       "name": "George Pickens",
       "team": "DAL",
@@ -4410,6 +4371,19 @@
       "ppg": 13.48
     },
     {
+      "id": "12489",
+      "name": "RJ Harvey",
+      "team": "DEN",
+      "pos": "RB",
+      "gp": 9,
+      "raw": 89.3,
+      "pen": 6,
+      "truePen": 0,
+      "saved": 0,
+      "total": 209.3,
+      "ppg": 9.92
+    },
+    {
       "id": "12520",
       "name": "Xavier Restrepo",
       "team": "TEN",
@@ -4473,6 +4447,19 @@
       "saved": 0,
       "total": 211.3,
       "ppg": 8.91
+    },
+    {
+      "id": "6794",
+      "name": "Justin Jefferson",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 13,
+      "raw": 171.8,
+      "pen": 2,
+      "truePen": 0,
+      "saved": 0,
+      "total": 211.8,
+      "ppg": 13.22
     },
     {
       "id": "8155",
@@ -4590,19 +4577,6 @@
       "saved": 0,
       "total": 213.4,
       "ppg": 13.81
-    },
-    {
-      "id": "3161",
-      "name": "Carson Wentz",
-      "team": "MIN",
-      "pos": "QB",
-      "gp": 4,
-      "raw": 13.94,
-      "pen": 10,
-      "truePen": 0,
-      "saved": 0,
-      "total": 213.94,
-      "ppg": 3.49
     },
     {
       "id": "12527",
@@ -4852,19 +4826,6 @@
       "ppg": 11.84
     },
     {
-      "id": "5849",
-      "name": "Kyler Murray",
-      "team": "MIN",
-      "pos": "QB",
-      "gp": 6,
-      "raw": 58.58,
-      "pen": 8,
-      "truePen": 0,
-      "saved": 0,
-      "total": 218.58,
-      "ppg": 9.76
-    },
-    {
       "id": "9230",
       "name": "Tanner McKee",
       "team": "PHI",
@@ -5019,6 +4980,19 @@
       "saved": 0,
       "total": 222.8,
       "ppg": 10.35
+    },
+    {
+      "id": "13347",
+      "name": "Demond Claiborne",
+      "team": "MIN",
+      "pos": "RB",
+      "gp": 4,
+      "raw": 3.1,
+      "pen": 11,
+      "truePen": 0,
+      "saved": 0,
+      "total": 223.1,
+      "ppg": 0.78
     },
     {
       "id": "12501",
@@ -5359,19 +5333,6 @@
       "ppg": 12.04
     },
     {
-      "id": "7547",
-      "name": "Amon-Ra St. Brown",
-      "team": "DET",
-      "pos": "WR",
-      "gp": 13,
-      "raw": 208.5,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 228.5,
-      "ppg": 16.04
-    },
-    {
       "id": "11056",
       "name": "Jared Wayne",
       "team": "—",
@@ -5448,19 +5409,6 @@
       "saved": 0,
       "total": 230.88,
       "ppg": 14.68
-    },
-    {
-      "id": "3163",
-      "name": "Jared Goff",
-      "team": "DET",
-      "pos": "QB",
-      "gp": 13,
-      "raw": 211.12,
-      "pen": 1,
-      "truePen": 0,
-      "saved": 0,
-      "total": 231.12,
-      "ppg": 16.24
     },
     {
       "id": "1339",
@@ -5580,6 +5528,32 @@
       "ppg": 15.32
     },
     {
+      "id": "7547",
+      "name": "Amon-Ra St. Brown",
+      "team": "DET",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 213.4,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 233.4,
+      "ppg": 15.24
+    },
+    {
+      "id": "3161",
+      "name": "Carson Wentz",
+      "team": "MIN",
+      "pos": "QB",
+      "gp": 4,
+      "raw": 13.94,
+      "pen": 11,
+      "truePen": 0,
+      "saved": 0,
+      "total": 233.94,
+      "ppg": 3.49
+    },
+    {
       "id": "4574",
       "name": "Cooper Rush",
       "team": "—",
@@ -5658,6 +5632,19 @@
       "ppg": 7.2
     },
     {
+      "id": "3163",
+      "name": "Jared Goff",
+      "team": "DET",
+      "pos": "QB",
+      "gp": 14,
+      "raw": 216.8,
+      "pen": 1,
+      "truePen": 0,
+      "saved": 0,
+      "total": 236.8,
+      "ppg": 15.49
+    },
+    {
       "id": "8167",
       "name": "Christian Watson",
       "team": "GB",
@@ -5682,6 +5669,19 @@
       "saved": 0,
       "total": 237,
       "ppg": 7.4
+    },
+    {
+      "id": "13269",
+      "name": "Fernando Mendoza",
+      "team": "LV",
+      "pos": "QB",
+      "gp": 6,
+      "raw": 57.28,
+      "pen": 9,
+      "truePen": 0,
+      "saved": 0,
+      "total": 237.28,
+      "ppg": 9.55
     },
     {
       "id": "13276",
@@ -5710,6 +5710,19 @@
       "ppg": 7.7
     },
     {
+      "id": "5849",
+      "name": "Kyler Murray",
+      "team": "MIN",
+      "pos": "QB",
+      "gp": 7,
+      "raw": 58.58,
+      "pen": 9,
+      "truePen": 1,
+      "saved": 0,
+      "total": 238.58,
+      "ppg": 11.23
+    },
+    {
       "id": "11557",
       "name": "Joe Milton",
       "team": "PHI",
@@ -5734,19 +5747,6 @@
       "saved": 0,
       "total": 239,
       "ppg": 11.29
-    },
-    {
-      "id": "13269",
-      "name": "Fernando Mendoza",
-      "team": "LV",
-      "pos": "QB",
-      "gp": 6,
-      "raw": 59,
-      "pen": 9,
-      "truePen": 0,
-      "saved": 0,
-      "total": 239,
-      "ppg": 9.83
     },
     {
       "id": "827",
@@ -5840,19 +5840,6 @@
       "ppg": 15.83
     },
     {
-      "id": "11237",
-      "name": "Jacob Saylors",
-      "team": "DET",
-      "pos": "RB",
-      "gp": 12,
-      "raw": 1.9,
-      "pen": 12,
-      "truePen": 10,
-      "saved": 0,
-      "total": 241.9,
-      "ppg": 16.83
-    },
-    {
       "id": "9220",
       "name": "Evan Hull",
       "team": "ARI",
@@ -5866,17 +5853,17 @@
       "ppg": 12.76
     },
     {
-      "id": "11604",
-      "name": "Brock Bowers",
-      "team": "LV",
-      "pos": "TE",
-      "gp": 10,
-      "raw": 142.1,
-      "pen": 5,
-      "truePen": 0,
+      "id": "11237",
+      "name": "Jacob Saylors",
+      "team": "DET",
+      "pos": "RB",
+      "gp": 13,
+      "raw": 2.2,
+      "pen": 12,
+      "truePen": 10,
       "saved": 0,
-      "total": 242.1,
-      "ppg": 14.21
+      "total": 242.2,
+      "ppg": 15.55
     },
     {
       "id": "13603",
@@ -5970,19 +5957,6 @@
       "ppg": 13.8
     },
     {
-      "id": "8250",
-      "name": "Tay Martin",
-      "team": "DET",
-      "pos": "WR",
-      "gp": 13,
-      "raw": 3.1,
-      "pen": 12,
-      "truePen": 11,
-      "saved": 0,
-      "total": 243.1,
-      "ppg": 17.16
-    },
-    {
       "id": "10227",
       "name": "Payne Durham",
       "team": "TB",
@@ -6007,6 +5981,19 @@
       "saved": 0,
       "total": 243.1,
       "ppg": 14.73
+    },
+    {
+      "id": "11604",
+      "name": "Brock Bowers",
+      "team": "LV",
+      "pos": "TE",
+      "gp": 10,
+      "raw": 143.3,
+      "pen": 5,
+      "truePen": 0,
+      "saved": 0,
+      "total": 243.3,
+      "ppg": 14.33
     },
     {
       "id": "11570",
@@ -6111,32 +6098,6 @@
       "saved": 0,
       "total": 245.7,
       "ppg": 10.95
-    },
-    {
-      "id": "11911",
-      "name": "Jeshaun Jones",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 7,
-      "raw": 6,
-      "pen": 12,
-      "truePen": 5,
-      "saved": 0,
-      "total": 246,
-      "ppg": 15.14
-    },
-    {
-      "id": "5973",
-      "name": "Josh Oliver",
-      "team": "MIN",
-      "pos": "TE",
-      "gp": 3,
-      "raw": 6.1,
-      "pen": 12,
-      "truePen": 1,
-      "saved": 0,
-      "total": 246.1,
-      "ppg": 8.7
     },
     {
       "id": "8194",
@@ -6594,19 +6555,6 @@
       "ppg": -0.3
     },
     {
-      "id": "4179",
-      "name": "Joshua Dobbs",
-      "team": "DET",
-      "pos": "QB",
-      "gp": 2,
-      "raw": 0.08,
-      "pen": 13,
-      "truePen": 1,
-      "saved": 0,
-      "total": 260.08,
-      "ppg": 10.04
-    },
-    {
       "id": "5850",
       "name": "Josh Jacobs",
       "team": "GB",
@@ -6659,19 +6607,6 @@
       "ppg": 16.18
     },
     {
-      "id": "2750",
-      "name": "DeAndre Carter",
-      "team": "DET",
-      "pos": "WR",
-      "gp": 7,
-      "raw": 1,
-      "pen": 13,
-      "truePen": 6,
-      "saved": 0,
-      "total": 261,
-      "ppg": 17.29
-    },
-    {
       "id": "9226",
       "name": "De'Von Achane",
       "team": "MIA",
@@ -6722,32 +6657,6 @@
       "saved": 0,
       "total": 261.2,
       "ppg": 15.15
-    },
-    {
-      "id": "12938",
-      "name": "Jackson Meeks",
-      "team": "DET",
-      "pos": "TE",
-      "gp": 4,
-      "raw": 1.3,
-      "pen": 13,
-      "truePen": 3,
-      "saved": 0,
-      "total": 261.3,
-      "ppg": 15.33
-    },
-    {
-      "id": "12775",
-      "name": "Max Brosmer",
-      "team": "MIN",
-      "pos": "QB",
-      "gp": 1,
-      "raw": 1.32,
-      "pen": 13,
-      "truePen": 0,
-      "saved": 0,
-      "total": 261.32,
-      "ppg": 1.32
     },
     {
       "id": "13329",
@@ -6865,6 +6774,19 @@
       "saved": 0,
       "total": 263,
       "ppg": 7.67
+    },
+    {
+      "id": "8250",
+      "name": "Tay Martin",
+      "team": "DET",
+      "pos": "WR",
+      "gp": 14,
+      "raw": 3.1,
+      "pen": 13,
+      "truePen": 12,
+      "saved": 0,
+      "total": 263.1,
+      "ppg": 17.36
     },
     {
       "id": "13403",
@@ -7049,6 +6971,32 @@
       "ppg": 14.33
     },
     {
+      "id": "11911",
+      "name": "Jeshaun Jones",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 7,
+      "raw": 6,
+      "pen": 13,
+      "truePen": 5,
+      "saved": 0,
+      "total": 266,
+      "ppg": 15.14
+    },
+    {
+      "id": "5973",
+      "name": "Josh Oliver",
+      "team": "MIN",
+      "pos": "TE",
+      "gp": 3,
+      "raw": 6.1,
+      "pen": 13,
+      "truePen": 1,
+      "saved": 0,
+      "total": 266.1,
+      "ppg": 8.7
+    },
+    {
       "id": "8129",
       "name": "Dameon Pierce",
       "team": "CHI",
@@ -7112,19 +7060,6 @@
       "saved": 0,
       "total": 267.7,
       "ppg": 16.77
-    },
-    {
-      "id": "8205",
-      "name": "Isiah Pacheco",
-      "team": "DET",
-      "pos": "RB",
-      "gp": 1,
-      "raw": 8.2,
-      "pen": 13,
-      "truePen": 0,
-      "saved": 0,
-      "total": 268.2,
-      "ppg": 8.2
     },
     {
       "id": "13303",
@@ -7413,19 +7348,6 @@
       "ppg": -0.3
     },
     {
-      "id": "2078",
-      "name": "Odell Beckham Jr.",
-      "team": "MIN",
-      "pos": "WR",
-      "gp": 4,
-      "raw": 0,
-      "pen": 14,
-      "truePen": 4,
-      "saved": 0,
-      "total": 280,
-      "ppg": 20
-    },
-    {
       "id": "5781",
       "name": "Malik Turner",
       "team": "—",
@@ -7460,19 +7382,6 @@
       "raw": 0,
       "pen": 14,
       "truePen": 2,
-      "saved": 0,
-      "total": 280,
-      "ppg": 20
-    },
-    {
-      "id": "6588",
-      "name": "Tom Kennedy",
-      "team": "DET",
-      "pos": "WR",
-      "gp": 5,
-      "raw": 0,
-      "pen": 14,
-      "truePen": 5,
       "saved": 0,
       "total": 280,
       "ppg": 20
@@ -7556,49 +7465,10 @@
       "ppg": 20
     },
     {
-      "id": "11820",
-      "name": "Devin Culp",
-      "team": "MIN",
-      "pos": "TE",
-      "gp": 1,
-      "raw": 0,
-      "pen": 14,
-      "truePen": 1,
-      "saved": 0,
-      "total": 280,
-      "ppg": 20
-    },
-    {
       "id": "11963",
       "name": "Chris Collier",
       "team": "—",
       "pos": "RB",
-      "gp": 1,
-      "raw": 0,
-      "pen": 14,
-      "truePen": 1,
-      "saved": 0,
-      "total": 280,
-      "ppg": 20
-    },
-    {
-      "id": "12356",
-      "name": "Jabari Small",
-      "team": "DET",
-      "pos": "RB",
-      "gp": 1,
-      "raw": 0,
-      "pen": 14,
-      "truePen": 1,
-      "saved": 0,
-      "total": 280,
-      "ppg": 20
-    },
-    {
-      "id": "12732",
-      "name": "Dominic Lovett",
-      "team": "DET",
-      "pos": "WR",
       "gp": 1,
       "raw": 0,
       "pen": 14,
@@ -7621,17 +7491,17 @@
       "ppg": 20
     },
     {
-      "id": "13516",
-      "name": "Max Bredeson",
-      "team": "MIN",
-      "pos": "RB",
-      "gp": 13,
-      "raw": 0,
+      "id": "4179",
+      "name": "Joshua Dobbs",
+      "team": "DET",
+      "pos": "QB",
+      "gp": 3,
+      "raw": 0.08,
       "pen": 14,
-      "truePen": 13,
+      "truePen": 2,
       "saved": 0,
-      "total": 280,
-      "ppg": 20
+      "total": 280.08,
+      "ppg": 13.36
     },
     {
       "id": "7585",
@@ -7703,13 +7573,13 @@
       "name": "Jarrett Stidham",
       "team": "DEN",
       "pos": "QB",
-      "gp": 2,
+      "gp": 1,
       "raw": 0.36,
       "pen": 14,
-      "truePen": 1,
+      "truePen": 0,
       "saved": 0,
       "total": 280.36,
-      "ppg": 10.18
+      "ppg": 0.36
     },
     {
       "id": "6659",
@@ -7781,13 +7651,13 @@
       "name": "Sam Howell",
       "team": "DAL",
       "pos": "QB",
-      "gp": 2,
+      "gp": 1,
       "raw": 0.8,
       "pen": 14,
-      "truePen": 1,
+      "truePen": 0,
       "saved": 0,
       "total": 280.8,
-      "ppg": 10.4
+      "ppg": 0.8
     },
     {
       "id": "11994",
@@ -7866,6 +7736,19 @@
       "saved": 0,
       "total": 280.9,
       "ppg": 10.45
+    },
+    {
+      "id": "2750",
+      "name": "DeAndre Carter",
+      "team": "DET",
+      "pos": "WR",
+      "gp": 7,
+      "raw": 1,
+      "pen": 14,
+      "truePen": 6,
+      "saved": 0,
+      "total": 281,
+      "ppg": 17.29
     },
     {
       "id": "8484",
@@ -8024,6 +7907,32 @@
       "ppg": 1.2
     },
     {
+      "id": "12938",
+      "name": "Jackson Meeks",
+      "team": "DET",
+      "pos": "TE",
+      "gp": 4,
+      "raw": 1.3,
+      "pen": 14,
+      "truePen": 3,
+      "saved": 0,
+      "total": 281.3,
+      "ppg": 15.33
+    },
+    {
+      "id": "12775",
+      "name": "Max Brosmer",
+      "team": "MIN",
+      "pos": "QB",
+      "gp": 1,
+      "raw": 1.32,
+      "pen": 14,
+      "truePen": 0,
+      "saved": 0,
+      "total": 281.32,
+      "ppg": 1.32
+    },
+    {
       "id": "8756",
       "name": "Brandon Johnson",
       "team": "PIT",
@@ -8041,13 +7950,13 @@
       "name": "Stetson Bennett IV",
       "team": "LAR",
       "pos": "QB",
-      "gp": 4,
+      "gp": 3,
       "raw": 1.42,
       "pen": 14,
-      "truePen": 3,
+      "truePen": 2,
       "saved": 0,
       "total": 281.42,
-      "ppg": 15.36
+      "ppg": 13.81
     },
     {
       "id": "9227",
@@ -8249,13 +8158,13 @@
       "name": "Aidan O'Connell",
       "team": "LV",
       "pos": "QB",
-      "gp": 2,
+      "gp": 1,
       "raw": 5.68,
       "pen": 14,
-      "truePen": 1,
+      "truePen": 0,
       "saved": 0,
       "total": 285.68,
-      "ppg": 12.84
+      "ppg": 5.68
     },
     {
       "id": "11562",
@@ -8321,6 +8230,19 @@
       "saved": 0,
       "total": 287.4,
       "ppg": 17.48
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "team": "DET",
+      "pos": "RB",
+      "gp": 1,
+      "raw": 8.2,
+      "pen": 14,
+      "truePen": 0,
+      "saved": 0,
+      "total": 288.2,
+      "ppg": 8.2
     },
     {
       "id": "12939",
@@ -8427,6 +8349,19 @@
       "ppg": 19.99
     },
     {
+      "id": "2078",
+      "name": "Odell Beckham Jr.",
+      "team": "MIN",
+      "pos": "WR",
+      "gp": 4,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 4,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
       "id": "2334",
       "name": "Phillip Dorsett",
       "team": "ARI",
@@ -8456,6 +8391,19 @@
       "id": "4950",
       "name": "Christian Kirk",
       "team": "SF",
+      "pos": "WR",
+      "gp": 1,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 1,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
+      "id": "5113",
+      "name": "Cedrick Wilson Jr.",
+      "team": "DET",
       "pos": "WR",
       "gp": 1,
       "raw": 0,
@@ -8508,6 +8456,19 @@
       "id": "6386",
       "name": "Alex Bachman",
       "team": "LAR",
+      "pos": "WR",
+      "gp": 5,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 5,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
+      "id": "6588",
+      "name": "Tom Kennedy",
+      "team": "DET",
       "pos": "WR",
       "gp": 5,
       "raw": 0,
@@ -8843,6 +8804,19 @@
       "ppg": 20
     },
     {
+      "id": "11820",
+      "name": "Devin Culp",
+      "team": "MIN",
+      "pos": "TE",
+      "gp": 2,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 2,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
       "id": "12062",
       "name": "Cam Grandy",
       "team": "CIN",
@@ -8908,6 +8882,19 @@
       "ppg": 20
     },
     {
+      "id": "12356",
+      "name": "Jabari Small",
+      "team": "DET",
+      "pos": "RB",
+      "gp": 2,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 2,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
       "id": "12357",
       "name": "David Martin-Robinson",
       "team": "TEN",
@@ -8968,6 +8955,19 @@
       "raw": 0,
       "pen": 15,
       "truePen": 2,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
+      "id": "12732",
+      "name": "Dominic Lovett",
+      "team": "DET",
+      "pos": "WR",
+      "gp": 1,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 1,
       "saved": 0,
       "total": 300,
       "ppg": 20
@@ -9259,6 +9259,19 @@
       "ppg": 20
     },
     {
+      "id": "13516",
+      "name": "Max Bredeson",
+      "team": "MIN",
+      "pos": "RB",
+      "gp": 14,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 14,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
       "id": "13541",
       "name": "Lewis Bond",
       "team": "HOU",
@@ -9419,13 +9432,13 @@
       "name": "Jahmyr Gibbs",
       "team": "DET",
       "pos": "RB",
-      "gp": 12,
-      "raw": 321.4,
+      "gp": 13,
+      "raw": 349.7,
       "pen": 2,
       "truePen": 0,
       "saved": 0,
-      "total": 361.4,
-      "ppg": 26.78
+      "total": 389.7,
+      "ppg": 26.9
     }
   ]
 }
