@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:17:26.275Z",
+  "generatedAt": "2026-12-23T13:04:47.914Z",
   "season": "2026",
   "rows": [
     {
@@ -7246,7 +7246,7 @@
     {
       "id": "13101",
       "name": "Gage Larvadain",
-      "team": "—",
+      "team": "BAL",
       "pos": "WR",
       "gp": 2,
       "raw": -1,
@@ -8598,7 +8598,7 @@
     {
       "id": "8500",
       "name": "John FitzPatrick",
-      "team": "KC",
+      "team": "—",
       "pos": "TE",
       "gp": 2,
       "raw": 0,
