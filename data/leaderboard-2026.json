@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:04:47.914Z",
+  "generatedAt": "2026-12-24T13:12:58.769Z",
   "season": "2026",
   "rows": [
     {
@@ -6232,7 +6232,7 @@
     {
       "id": "4574",
       "name": "Cooper Rush",
-      "team": "—",
+      "team": "PIT",
       "pos": "QB",
       "gp": 2,
       "raw": -5.84,
@@ -7571,7 +7571,7 @@
     {
       "id": "2750",
       "name": "DeAndre Carter",
-      "team": "DET",
+      "team": "—",
       "pos": "WR",
       "gp": 7,
       "raw": 1,
@@ -7961,7 +7961,7 @@
     {
       "id": "5086",
       "name": "Marquez Valdes-Scantling",
-      "team": "DAL",
+      "team": "—",
       "pos": "WR",
       "gp": 4,
       "raw": 3.2,
@@ -8596,9 +8596,22 @@
       "ppg": 20
     },
     {
+      "id": "8423",
+      "name": "Brittain Brown",
+      "team": "CHI",
+      "pos": "RB",
+      "gp": 1,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 1,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
       "id": "8500",
       "name": "John FitzPatrick",
-      "team": "—",
+      "team": "KC",
       "pos": "TE",
       "gp": 2,
       "raw": 0,
@@ -8669,6 +8682,19 @@
       "raw": 0,
       "pen": 15,
       "truePen": 8,
+      "saved": 0,
+      "total": 300,
+      "ppg": 20
+    },
+    {
+      "id": "10217",
+      "name": "Clayton Tune",
+      "team": "BUF",
+      "pos": "QB",
+      "gp": 1,
+      "raw": 0,
+      "pen": 15,
+      "truePen": 1,
       "saved": 0,
       "total": 300,
       "ppg": 20
